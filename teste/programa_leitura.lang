@@ -1,0 +1,20 @@
+// Exemplo de uso do comando read()
+int ano_nascimento;
+int ano_atual;
+int idade;
+
+// Lê o ano de nascimento (o simulador MIPS vai pausar esperando vc digitar um número e apertar Enter)
+print("Digite o ano de nascimento:");
+read(ano_nascimento);
+
+// Lê o ano atual
+print("Digite o ano atual:");
+read(ano_atual);
+
+// Calcula a idade
+idade = ano_atual - ano_nascimento;
+
+
+// Imprime a idade calculada
+print("A sua idade é: ");
+print(idade);

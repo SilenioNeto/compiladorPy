@@ -1,0 +1,16 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos gerados automaticamente pela biblioteca PLY (Lex/Yacc)
+parsetab.py
+parser.out
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+#Remove os arquivos gerados pelo compilador
+*.s
+teste/*.s

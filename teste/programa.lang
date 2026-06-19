@@ -1,0 +1,27 @@
+int a;
+int be;
+int c;
+bool cond;
+
+a = 10;
+be = 5;
+
+// Operacao aritmetica simples
+c = a + be * 2;
+
+print(c);
+
+// Estrutura de decisao
+cond = a > be;
+if (cond) {
+    print(a);
+} else {
+    print(be);
+}
+
+// Estrutura de repeticao
+while (be < a) {
+    be = be + 1;
+}
+
+print(be);
